@@ -1,0 +1,5 @@
+{
+  "name": "StudyBuddy AI",
+  "description": "An interactive study assistant that turns your class notes into summaries, key concepts, and quizzes.",
+  "requestFramePermissions": []
+}
